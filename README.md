@@ -1,16 +1,21 @@
-## Hi there 👋
+# David Pastor Díaz
 
-<!--
-**Dapadi/Dapadi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Desarrollo full stack junior · Integraciones y automatización**
 
-Here are some ideas to get you started:
+Estudio 2.º de Desarrollo de Aplicaciones Web en Alicante. Me gusta construir aplicaciones que resuelvan problemas concretos: desde una web para una academia hasta una herramienta que convierte datos oficiales en información útil.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Busco **prácticas curriculares de DAW con convenio de mi instituto** en Alicante, Elche o en remoto desde España.
+
+## Proyectos destacados
+
+| Proyecto | Qué puedes ver |
+| --- | --- |
+| [Docere Center](https://docere.center/) | Aplicación web para una academia de Aspe. En la web pública se puede ver el flujo de inscripción al taller de Navidad. |
+| [Gasolina CV](https://github.com/Dapadi/preciogasolineras) | Comparador que procesa datos públicos y genera páginas por municipio con Node.js y GitHub Actions. |
+| [TradeLab](https://github.com/Dapadi/TradeLab) | Simulación de estrategias con datos históricos. API con FastAPI, interfaz con Next.js y entorno de desarrollo con Docker. No ejecuta operaciones reales. |
+
+## Tecnologías
+
+JavaScript · TypeScript · PHP · SQL · Next.js · Prisma · PostgreSQL
+
+[Ver mi portfolio web](https://davidpastordiaz.vercel.app/)
